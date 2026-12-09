@@ -31,6 +31,10 @@
 
 
 
+## 💻 Tech Stack
+<p align="center">
+  <img src="https://stackglow.vercel.app/api/icons?i=n8n%2Cdocker%2Clinuxoriginal%2Cpostgres%2Cvscode%2Cubuntu%2Cpython%2Cgit%2Caws%2Cgoogle%2Cfastapi%2Cclaude" alt="My Tech Stack" />
+</p>
 
 
 
