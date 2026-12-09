@@ -37,7 +37,6 @@
 
 
 
-<h3 align="center">⚡ 𝘈𝘐 𝘈𝘶𝘵𝘰𝘮𝘢𝘵𝘪𝘰𝘯 𝘋𝘦𝘷𝘦𝘭𝘰𝘱𝘦𝘳 & 𝘈𝘨𝘦𝘯𝘵 𝘚𝘱𝘦𝘤𝘪𝘢𝘭𝘪𝘴𝘵 🛠️ 𝘉uilding 𝘪ntelligent 𝘸orkflows 𝘸ith 𝚗𝟾𝚗, 𝘋𝘰𝘤𝘬𝘦𝘳, 𝘢𝘯𝘥 𝘈𝘗𝘐𝘴</h3>
 
 <br>
 <br>
