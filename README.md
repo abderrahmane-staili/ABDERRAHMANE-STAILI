@@ -1,12 +1,46 @@
 <h1 align="center">👋 𝘏𝘰𝘮𝘦 𝘰𝘧 𝘵𝘩𝘦 𝘈𝘶𝘵𝘰𝘮𝘢𝘵𝘪𝘰𝘯 𝘔𝘢𝘵𝘳𝘪𝘹</h1>
+
+
+
+
+
+<h3 align="center">── GitHub Trophies 🏆 ──</h3>
+
+<div align="center">
+  <img
+    src="https://trophy.ryglcloud.net/?username=1soka&theme=aura&no-frame=true&no-bg=true&margin-w=10&row=1&column=6&title=-Issues,-Reviews"
+    width="100%"
+    alt="GitHub Trophies"
+  />
+</div>
+
+
+
+
+
+
+# 📊 GitHub Stats:
+<!--
+![](https://github-readme-stats.shion.dev/api?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+-->
+![](https://streak-stats.demolab.com/?user=Tsuyakashi&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+
+
+
+
+
+
+
+
 <h3 align="center">⚡ 𝘈𝘐 𝘈𝘶𝘵𝘰𝘮𝘢𝘵𝘪𝘰𝘯 𝘋𝘦𝘷𝘦𝘭𝘰𝘱𝘦𝘳 & 𝘈𝘨𝘦𝘯𝘵 𝘚𝘱𝘦𝘤𝘪𝘢𝘭𝘪𝘴𝘵 🛠️ 𝘉uilding 𝘪ntelligent 𝘸orkflows 𝘸ith 𝚗𝟾𝚗, 𝘋𝘰𝘤𝘬𝘦𝘳, 𝘢𝘯𝘥 𝘈𝘗𝘐𝘴</h3>
 
 <br>
 <br>
-
-<p align="center">
-  <img width="600" alt="ttttttttttttttttttttt75" src="https://github.com/user-attachments/assets/89fc3c23-c799-475e-bffb-3d44eba25362" />
-</p>
 
 <br>
 <br>
@@ -34,6 +68,3 @@
   <img src="https://raw.githubusercontent.com/standardgalactic/standardgalactic/main/randomizer.gif" />
 </p>
 
-<p align="center">
-  <img src="https://github.com/standardgalactic/standardgalactic/blob/main/home.png" width="450">
-</p>
