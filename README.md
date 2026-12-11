@@ -12,10 +12,24 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
 </div>
 
 
-
-
-
 <h1 align="center">👋 𝘏𝘰𝘮𝘦 𝘰𝘧 𝘵𝘩𝘦 𝘈𝘶𝘵𝘰𝘮𝘢𝘵𝘪𝘰𝘯 𝘔𝘢𝘵𝘳𝘪𝘹</h1>
+
+
+
+# 📊 GitHub Stats:
+<!--
+![](https://github-readme-stats.shion.dev/api?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+-->
+![](https://streak-stats.demolab.com/?user=Tsuyakashi&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+
+
+
+
+
 
 
 
@@ -34,16 +48,6 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
 
 
 
-
-
-# 📊 GitHub Stats:
-<!--
-![](https://github-readme-stats.shion.dev/api?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
--->
-![](https://streak-stats.demolab.com/?user=Tsuyakashi&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
 
