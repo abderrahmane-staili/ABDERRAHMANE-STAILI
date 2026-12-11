@@ -1,3 +1,13 @@
+**Hey! I'm Abderrahmane**, an Automation Developer focused on building intelligent workflows, AI agents, and business automation solutions.
+
+I specialize in building automation workflows using n8n, LLMs, APIs, and RAG systems. I have hands-on project experience integrating APIs, automating business processes, and developing AI-powered customer support systems.
+
+My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker, and Git/GitHub. I'm continuously improving my backend development skills to build more advanced automation solutions.
+
+
+
+
+
 <h1 align="center">👋 𝘏𝘰𝘮𝘦 𝘰𝘧 𝘵𝘩𝘦 𝘈𝘶𝘵𝘰𝘮𝘢𝘵𝘪𝘰𝘯 𝘔𝘢𝘵𝘳𝘪𝘹</h1>
 
 
