@@ -16,7 +16,7 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
 
 
 
-# 📊 GitHub Stats:
+## 📊 GitHub Stats:
 <!--
 ![](https://github-readme-stats.shion.dev/api?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 -->
@@ -58,11 +58,7 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
 </p>
 
 
-<h2 align="center">
-  Hey I'am Abderrahmane, I am 20 years old. an AI automation developer living in Meknes, Morocco, I specialize in building AI workflows and intelligent agents using n8n, Node.js, and communication tools. If you want to get in touch with me, click on the Gmail button below.
-</h2>
 
-<br>
 
 
 
