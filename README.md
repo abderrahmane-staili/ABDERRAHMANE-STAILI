@@ -57,6 +57,49 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
   <img src="https://stackglow.vercel.app/api/icons?i=n8n%2Cdocker%2Clinuxoriginal%2Cpostgres%2Cvscode%2Cubuntu%2Cpython%2Cgit%2Caws%2Cgoogle%2Cfastapi%2Cclaude" alt="My Tech Stack" />
 </p>
 
+<div align="center">
+
+
+
+
+
+**Languages & Databases**
+
+<img src="https://img.shields.io/badge/Python-00C853?style=flat&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-00C853?style=flat&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-00C853?style=flat&logo=databricks&logoColor=white"/>
+
+**Frameworks & Libraries**
+
+<img src="https://img.shields.io/badge/FastAPI-00C853?style=flat&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-00C853?style=flat&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-00C853?style=flat&logo=playwright&logoColor=white"/>
+
+**Tools & DevOps**
+
+<img src="https://img.shields.io/badge/n8n-00C853?style=flat&logo=n8n&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-00C853?style=flat&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-00C853?style=flat&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-00C853?style=flat&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux-00C853?style=flat&logo=linux&logoColor=white"/>
+
+**AI Tools**
+
+<img src="https://img.shields.io/badge/OpenAI-00C853?style=flat&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-00C853?style=flat&logo=anthropic&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-00C853?style=flat&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-00C853?style=flat&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hugging_Face-00C853?style=flat&logo=huggingface&logoColor=white"/>
+
+**Other Skills**
+
+<img src="https://img.shields.io/badge/REST_APIs-00C853?style=flat"/>
+<img src="https://img.shields.io/badge/RAG-00C853?style=flat"/>
+<img src="https://img.shields.io/badge/CRM_Automation-00C853?style=flat"/>
+<img src="https://img.shields.io/badge/Workflow_Automation-00C853?style=flat"/>
+
+</div>
+
 
 
 
