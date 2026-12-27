@@ -108,3 +108,12 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
   <img src="https://raw.githubusercontent.com/standardgalactic/standardgalactic/main/randomizer.gif" />
 </p>
 
+
+
+
+
+
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tormentionrex-hub/tormentionrex-hub/main/assets/auricolare-linux.gif" width="120px" />
+</div>
