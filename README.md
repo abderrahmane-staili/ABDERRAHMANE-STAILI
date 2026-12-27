@@ -22,18 +22,6 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
 
 
 
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abderrahmane-staili&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abderrahmane-staili&layout=compact&theme=tokyonight&hide_border=true" height="170" />
-</p>
-
-
-
-
-
-
 ## 📊 GitHub Stats:
 <!--
 ![](https://github-readme-stats.shion.dev/api?username=Tsuyakashi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
