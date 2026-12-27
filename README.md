@@ -15,6 +15,11 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
 <h1 align="center">👋 𝘏𝘰𝘮𝘦 𝘰𝘧 𝘵𝘩𝘦 𝘈𝘶𝘵𝘰𝘮𝘢𝘵𝘪𝘰𝘯 𝘔𝘢𝘵𝘳𝘪𝘹</h1>
 
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tormentionrex-hub/tormentionrex-hub/main/assets/auricolare-linux.gif" width="120px" />
+</div>
+
+
 
 ## 📊 GitHub Stats:
 <!--
@@ -114,6 +119,4 @@ My technical skills include n8n, Python, FastAPI, PostgreSQL, REST APIs, Docker,
 
 
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/tormentionrex-hub/tormentionrex-hub/main/assets/auricolare-linux.gif" width="120px" />
-</div>
+
